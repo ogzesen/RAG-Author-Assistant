@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ChromaDB / Vector database
+vectordb/
+*.sqlite3
+
+# Output files (generated at runtime)
+output/*.txt
+output/*.ics
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documents (copyrighted content — not included in repo)
+data/documents/*.pdf
+data/documents/*.docx
+
+# Environment / secrets
+.env
+*.env
